@@ -25,9 +25,9 @@ Follow these steps to install the CTAG TBD Desktop platform into the Arduino IDE
 1. Open **Arduino IDE**.
 2. Go to **File > Preferences**.
 3. In the **Additional Board Manager URLs** field, add:
-´´´
+```
 https://efratsy.github.io/dadamachines_ctag_tbd_arduino_package/package_dadamachines_ctag_tbd_index.json
-´´´
+```
 4. Confirm with **OK**.
 
 ### b. Install the Platform
