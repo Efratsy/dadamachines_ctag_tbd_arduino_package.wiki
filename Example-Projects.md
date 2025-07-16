@@ -6,7 +6,7 @@ Each project demonstrates practical use of the provided Arduino hardware package
 
 ---
 
-## 🎛 Groovebox Sequencer (RP2040)
+## Groovebox Sequencer (RP2040)
 
 A fully interactive 16-step MIDI sequencer that demonstrates real-time control, dual-core coordination, and support for both USB and TRS MIDI output.
 
@@ -40,7 +40,7 @@ A fully interactive 16-step MIDI sequencer that demonstrates real-time control, 
 
 ---
 
-## 🔊 Dual-Core Sound Machine (RP2040 + ESP32)
+## Dual-Core Sound Machine (RP2040 + ESP32)
 
 A modular synthesizer using two microcontrollers:  
 - RP2040 as UI Controller  
