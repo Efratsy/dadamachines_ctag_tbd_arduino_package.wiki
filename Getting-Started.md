@@ -34,7 +34,10 @@ https://efratsy.github.io/dadamachines_ctag_tbd_arduino_package/package_dadamach
 
 1. Go to **Tools > Board > Boards Manager...**
 2. Search for **dadamachines**.
-3. Select **dadamachines CTAG TBD Desktop** and click **Install**.
+3. Select **dadamachines CTAG TBD ESP32** & **dadamachines CTAG TBD RP2040** and click **Install**.
+
+![](https://github.com/Efratsy/dadamachines_ctag_tbd_arduino_package/blob/main/docs/images/arduino_boards_install_screenshot.png?raw=true)
+
 4. After installation, choose your board from **Tools > Board > dadamachines CTAG TBD Desktop**.
 
 ---
