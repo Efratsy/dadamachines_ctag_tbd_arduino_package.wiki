@@ -84,7 +84,7 @@ If you're experiencing unexpected behavior, check this guide before diving into 
 
 - Check that you are using a **data-capable USB-C cable** (not a charge-only cable).
 - Hold the **BOOTSEL button** while plugging in to enter UF2 bootloader mode.
-- or: Press and hold **BOOT**, then tap **EN** (reset), then release **BOOT**.
+- or: Press and hold **BOOT**, then tap **reset**, then release **BOOT**.
 
 ---
 
