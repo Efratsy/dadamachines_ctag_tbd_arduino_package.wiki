@@ -8,30 +8,47 @@ The `CTAG_LED` library provides a simplified interface for controlling NeoPixel-
 
 - Simple API for setting individual RGB LEDs
 - Built-in brightness control
-- Automatic `show()` handling via wrapper
-- Automatically clears LEDs at startup
+- Automatically clears all LEDs at startup
+- Internally manages `Adafruit_NeoPixel` logic
 
 ---
 
-### Quick Start
+### Using the Built-In Onboard LED
+
+Most CTAG TBD boards provide a built-in single NeoPixel LED connected to a predefined pin.
+
+Use the `PIN_NEOPIXEL` constant defined in the board’s `variant.h`:
 
 ```cpp
 #include <CTAG_LED.h>
 
-// Define the LED strip
-CTAG_LED leds(16, 10); // 16 pixels on GPIO 10
+CTAG_LED led(1, PIN_NEOPIXEL); // Only 1 onboard LED
+
+void setup() {
+  led.begin();
+  led.setBrightness(64);
+  led.setPixelColor(0, 255, 0, 0); // Red
+  led.show();
+}
+```
+
+> `PIN_NEOPIXEL` is defined per board variant and maps to the correct GPIO pin internally.  
+> You don’t need to hardcode the pin manually.
+
+---
+
+### Custom Strip Example (UI Board)
+
+```cpp
+#include <CTAG_LED.h>
+
+CTAG_LED leds(16, 10); // 16-pixel NeoPixel strip on GPIO 10
 
 void setup() {
   leds.begin();
   leds.setBrightness(64);
-  leds.setPixelColor(0, 255, 0, 0); // Red
-  leds.setPixelColor(1, 0, 255, 0); // Green
-  leds.setPixelColor(2, 0, 0, 255); // Blue
+  leds.setPixelColor(0, 0, 0, 255); // Blue
   leds.show();
-}
-
-void loop() {
-  // Optional animations
 }
 ```
 
@@ -41,19 +58,19 @@ void loop() {
 
 | Function | Description |
 |----------|-------------|
-| `begin()` | Initializes the LED strip. Call this in `setup()`. |
-| `show()` | Sends the buffer to the physical LEDs. |
-| `clear()` | Turns off all LEDs and clears the buffer. |
-| `setPixelColor(n, r, g, b)` | Sets the color of pixel `n` (0-based). |
-| `setBrightness(b)` | Sets global brightness (0–255). |
+| `begin()` | Initializes the LED strip. Call in `setup()`. |
+| `show()` | Flushes internal buffer to LEDs. |
+| `clear()` | Turns off all pixels and clears the buffer. |
+| `setPixelColor(index, r, g, b)` | Sets individual pixel color. |
+| `setBrightness(level)` | Sets global brightness (0–255). |
 
 ---
 
 ### Notes
 
-- You must call `show()` after changing any pixels.
-- Use `clear()` followed by `show()` to turn off all LEDs.
-- LED power consumption increases with brightness. Adjust accordingly.
+- Always call `show()` after setting pixel colors.
+- Use `clear()` to reset LEDs, followed by `show()`.
+- Excessive brightness increases power consumption.
 
 ---
 
