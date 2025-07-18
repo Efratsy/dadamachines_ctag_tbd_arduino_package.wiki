@@ -26,7 +26,7 @@ If you're experiencing unexpected behavior, check this guide before diving into 
 ### TRS MIDI Not Working
 
 - **Is your cable TRS-A or TRS-B?**  
-  The CTAG TBD hardware uses the **TRS-B standard** (Ring = TX, Tip = Ground). Using a TRS-A cable (used by some Roland devices) will not work.
+  Check if you are using the correct type and setting.
 
 - **Swapped OUT/THRU Connectors:**  
   Some board revisions may have the **OUT and THRU connectors physically swapped**.  
