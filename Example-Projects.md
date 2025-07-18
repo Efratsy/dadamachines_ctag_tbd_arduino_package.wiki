@@ -35,8 +35,9 @@ A fully interactive 16-step MIDI sequencer that demonstrates real-time control, 
 
 ### Demo Videos
 
-- **USB MIDI Version** – *[TODO: Insert link here]*
-- **TRS MIDI Version** – *[TODO: Insert link here]*
+- [CTAG TBD Groovebox Sequencer TRS MIDI – Demo Video](https://youtu.be/a8vQjtcWq00)
+- [CTAG TBD Groovebox Sequencer USB MIDI – Demo Video](https://youtu.be/aMl7x4XkjIw)
+
 
 ---
 
