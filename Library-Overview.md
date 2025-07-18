@@ -10,14 +10,14 @@ Each library is installed automatically when you install the hardware package vi
 
 | Library                | Description                                                                 |
 |------------------------|-----------------------------------------------------------------------------|
-| **[CTAG_Audio](wiki/CTAG_Audio)**         | Manages I2S audio streams and codec configuration.                          |
-| **[CTAG_Button](wiki/CTAG_Button)**        | Provides debouncing and easy access to digital button input.                |
-| **[CTAG_Display](wiki/CTAG_Display)**       | Supports SH1106/SSD1306 OLED displays, including layout and text helpers.   |
-| **[CTAG_ExtensionBoard](wiki/CTAG_ExtensionBoard)**| Unified interface for the Extension UI Board (buttons, pots, encoder, LEDs).|
-| **[CTAG_LED](wiki/CTAG_LED)**           | Controls NeoPixel LEDs with brightness and animation control.               |
-| **[CTAG_TRSMIDI](wiki/CTAG_TRSMIDI)**       | Enables TRS MIDI input and output via UART.                                 |
-| **[CTAG_USBMIDI](wiki/CTAG_USBMIDI)**       | USB MIDI Host and Device support, including automatic device detection.     |
-| **[CTAG_SPI_IPC](wiki/CTAG_SPI_IPC)**       | SPI-based inter-processor communication between two MCUs.                   |
+| **[CTAG_Audio](./CTAG_Audio)**         | Manages I2S audio streams and codec configuration.                          |
+| **[CTAG_Button](./CTAG_Button)**        | Provides debouncing and easy access to digital button input.                |
+| **[CTAG_Display](./CTAG_Display)**       | Supports SH1106/SSD1306 OLED displays, including layout and text helpers.   |
+| **[CTAG_ExtensionBoard](./CTAG_ExtensionBoard)**| Unified interface for the Extension UI Board (buttons, pots, encoder, LEDs).|
+| **[CTAG_LED](./CTAG_LED)**           | Controls NeoPixel LEDs with brightness and animation control.               |
+| **[CTAG_TRSMIDI](./CTAG_TRSMIDI)**       | Enables TRS MIDI input and output via UART.                                 |
+| **[CTAG_USBMIDI](./CTAG_USBMIDI)**       | USB MIDI Host and Device support, including automatic device detection.     |
+| **[CTAG_SPI_IPC](./CTAG_SPI_IPC)**       | SPI-based inter-processor communication between two MCUs.                   |
 
 ---
 
