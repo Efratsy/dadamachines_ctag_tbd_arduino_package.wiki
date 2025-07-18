@@ -10,7 +10,7 @@ Each library is installed automatically when you install the hardware package vi
 
 | Library                | Description                                                                 |
 |------------------------|-----------------------------------------------------------------------------|
-| **CTAG_Audio**         | Manages I2S audio streams and codec configuration.                          |
+| **[CTAG_Audio](wiki/CTAG_Audio)**         | Manages I2S audio streams and codec configuration.                          |
 | **CTAG_Button**        | Provides debouncing and easy access to digital button input.                |
 | **CTAG_Display**       | Supports SH1106/SSD1306 OLED displays, including layout and text helpers.   |
 | **CTAG_ExtensionBoard**| Unified interface for the Extension UI Board (buttons, pots, encoder, LEDs).|
