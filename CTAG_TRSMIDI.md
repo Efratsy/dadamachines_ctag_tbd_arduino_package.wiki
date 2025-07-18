@@ -6,7 +6,7 @@ The `CTAG_TRSMIDI` library provides a callback-based interface to send and recei
 
 ### Initialization
 
-To use this library, include it and call `begin()` with a reference to the hardware serial port (e.g., `Serial1`, `Serial2`, etc.):
+To use this library, include it and call `begin()` with a reference to the hardware serial port (e.g., `Serial1`, `Serial2`, etc.) **after setting the MIDI baud rate** (31250):
 
 ```cpp
 #include <CTAG_TRSMIDI.h>
@@ -14,7 +14,8 @@ To use this library, include it and call `begin()` with a reference to the hardw
 CTAG_TRSMIDI midi;
 
 void setup() {
-  midi.begin(Serial1); // Initialize with the correct hardware port
+  Serial2.begin(31250);     // Standard MIDI baud rate
+  midi.begin(Serial2);      // Initialize TRS-MIDI with Serial2
 }
 
 void loop() {
@@ -53,7 +54,8 @@ void myNoteOn(byte ch, byte note, byte vel) {
 }
 
 void setup() {
-  midi.begin(Serial1);
+  Serial2.begin(31250);
+  midi.begin(Serial2);
   midi.setHandleNoteOn(myNoteOn);
 }
 ```
@@ -79,8 +81,8 @@ String name = CTAG_TRSMIDI::getNoteName(60); // Returns "C4"
 ### Additional Notes
 
 - Ensure the TRS MIDI port is wired correctly (Type A or B).
-- On some boards, TX/RX lines may be inverted or rerouted. Test your setup.
-- If no MIDI events arrive, verify that the correct hardware Serial port is passed to `begin()`.
+- On some boards, TX/RX lines may be inverted or rerouted. Test your setup carefully.
+- The MIDI baud rate **must** be set to `31250` using `SerialX.begin(31250)` before calling `midi.begin(...)`.
 
 ---
 
