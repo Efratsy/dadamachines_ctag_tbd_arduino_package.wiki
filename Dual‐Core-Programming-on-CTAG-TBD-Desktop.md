@@ -70,7 +70,7 @@ This approach is more flexible but requires careful task and memory management. 
 
 ## Design Notes for CTAG TBD Desktop
 
-- On **RP2040**, audio is usually handled in `loop()` (Core 0), and UI/control logic in `loop1()` (Core 1).
+- On **RP2040**, tasks such as the SPI connection to the ESP32 usually run in `loop()` (Core 0), and UI/control logic in `loop1()` (Core 1).
 - On **ESP32**, audio tasks should be pinned to **Core 1**, which is typically reserved for high-priority processing, while UI can run on Core 0.
 - Use FreeRTOS queues or semaphores for communication between tasks on the ESP32.
 
