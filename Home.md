@@ -24,6 +24,7 @@ This wiki contains:
 - [CTAG Libraries Overview](./Library-Overview)
 - [Example Projects and Tutorials](./Example-Projects)
 - [Dual-Core Programming on CTAG TBD Desktop](./Dual‐Core-Programming-on-CTAG-TBD-Desktop)
+- [Serial Output Configuration](./Serial-Output-Configuration)
 - [Troubleshooting and FAQ](./Troubleshooting)
 
 ---
