@@ -23,7 +23,7 @@ This wiki contains:
 - [Getting Started with CTAG TBD Desktop](./Getting-Started)
 - [CTAG Libraries Overview](./Library-Overview)
 - [Example Projects and Tutorials](./Example-Projects)
-- [ual-Core Programming on CTAG TBD Desktop](./Dual‐Core-Programming-on-CTAG-TBD-Desktop)
+- [Dual-Core Programming on CTAG TBD Desktop](./Dual‐Core-Programming-on-CTAG-TBD-Desktop)
 - [Troubleshooting and FAQ](./Troubleshooting)
 
 ---
