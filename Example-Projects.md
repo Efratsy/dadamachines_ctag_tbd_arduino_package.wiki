@@ -83,6 +83,8 @@ A modular synthesizer using two microcontrollers:
 ### Demo Video
 
 -  [CTAG TBD SoundMachine – Demo Video](https://www.youtube.com/watch?v=uanLRjWEnyI)
+-  [CTAG TBD SoundMachine – Demo Video (Better Audio)](https://youtu.be/6ekbauhtEHM)
+
 
 ---
 
